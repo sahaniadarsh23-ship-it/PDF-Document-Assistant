@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+openai
+python-dotenv
+python-multipart
+pypdf
+python-docx
+qdrant-client
+fastembed
+sentence-transformers
+requests
+httpx
+pytest

@@ -1,0 +1,63 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Local runtime storage, logs & vector DB
+data/qdrant_db/
+data/uploads/
+data/logs/
+data/documents.json
+data/activity.json
+data/knowledge.db
+*.db
+*.sqlite*
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Backup folders
+.backup*/
+.backup*/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Python coverage
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Node dependencies (if frontend uses Node)
+node_modules/
+
+# OS files
+.DS_Store
